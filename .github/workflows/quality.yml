@@ -10,3 +10,5 @@ jobs:
           node-version: 22
       - run: node --check app.js
       - run: node tests/smoke.cjs
+      - run: node tests/hash.cjs
+      - run: node tests/hash.cjs
